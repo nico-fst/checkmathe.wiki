@@ -1,0 +1,1 @@
+Checkmathe.de is currently based on a PostgreSQL server
